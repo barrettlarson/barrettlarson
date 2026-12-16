@@ -1,6 +1,6 @@
 # Hi, I'm Barrett 👋
 
-Senior Computer Science student at **Virginia Tech** and Incoming Software Engineer at **Expedition Technology**
+Senior Computer Science student at **Virginia Tech** | Incoming Software Engineer at **Expedition Technology**
 
 ### 🛠️ Tech I work with
 
